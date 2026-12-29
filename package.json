@@ -1,0 +1,13 @@
+{
+  "name": "yc-crew",
+  "version": "0.0.1",
+  "private": true,
+  "description": "제품 목표를 주면 에이전트 팀이 할 일을 제안하고, 승인하면 계획하고 실행한다",
+  "license": "MIT",
+  "type": "module",
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "test": "node --test 'test/*.test.mjs'",
+    "diagram": "node docs/sync-diagram.mjs"
+  }
+}
